@@ -24,8 +24,8 @@ This roadmap takes us from a blank slate to a functional, decoupled ToDo applica
 **Plans**: 2 plans
 
 Plans:
-- [ ] 01-01: Initialize Spring Boot 4 project and configure H2/Virtual Threads.
-- [ ] 01-02: Implement Task entity and REST controller.
+- [x] 01-01: Initialize Spring Boot 4 project and configure H2/Virtual Threads.
+- [x] 01-02: Implement Task entity and REST controller.
 
 ### Phase 2: Frontend Foundation
 **Goal**: A React 19 application with Vite proxy configured to communicate with the backend.

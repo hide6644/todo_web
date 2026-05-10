@@ -1,0 +1,5 @@
+/home/hide6644/vscode/todo_web/backend/src/main/java/com/example/todo/TodoApplication.java
+/home/hide6644/vscode/todo_web/backend/src/main/java/com/example/todo/controller/TaskController.java
+/home/hide6644/vscode/todo_web/backend/src/main/java/com/example/todo/model/Task.java
+/home/hide6644/vscode/todo_web/backend/src/main/java/com/example/todo/repository/TaskRepository.java
+/home/hide6644/vscode/todo_web/backend/src/main/java/com/example/todo/service/TaskService.java
